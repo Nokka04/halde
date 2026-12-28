@@ -4,7 +4,7 @@ Site vitrine et boutique de démonstration pour une marque fictive de vêtements
 
 Interface et animations adaptées d'un modèle existant, code réécrit, marque fictive. Aucune commande n'est traitée et aucun message n'est envoyé.
 
-Adaptation : Alioune Cisse. Images générées par IA.
+Projet de portfolio d'Alioune Cisse. Images générées par IA.
 
 ## Pages
 

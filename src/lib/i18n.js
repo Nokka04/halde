@@ -65,7 +65,6 @@ const dict = {
       place: "Atelier",
       address: ["Atelier HALDE", "Quelque part dans les Alpes", "Marque fictive"],
       rights: "Projet concept, marque fictive.",
-      credit: "Adaptation :",
     },
     nav: {
       home: "Accueil",
@@ -179,7 +178,6 @@ const dict = {
       place: "Workshop",
       address: ["HALDE workshop", "Somewhere in the Alps", "Fictional brand"],
       rights: "Concept project, fictional brand.",
-      credit: "Adapted by",
     },
     nav: {
       home: "Home",

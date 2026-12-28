@@ -53,7 +53,6 @@ export default function PiedDePage() {
           <p className="titre5">Halde</p>
           <p className={`lecture lecturePied ${styles.droits}`}>©2026 {t.footer.rights}</p>
           <p className="lecture lecturePied">
-            {t.footer.credit}{" "}
             {PORTFOLIO_URL ? (
               <a href={PORTFOLIO_URL} target="_blank" rel="noreferrer">
                 {CREDIT_NAME}
