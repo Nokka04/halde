@@ -1,0 +1,118 @@
+.entete {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: calc(25svh + var(--marge));
+}
+
+.titre {
+  width: 50%;
+}
+
+.filet {
+  height: 0.125rem;
+  background: var(--brume);
+}
+
+.filtres {
+  display: flex;
+  gap: 1rem;
+  font-weight: 500;
+}
+
+.filtres > * {
+  flex: 1 1 0;
+}
+
+.categories,
+.couleurs {
+  display: flex;
+  gap: 1rem;
+}
+
+.categories {
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.categories button {
+  color: var(--ardoise);
+  text-align: left;
+}
+
+.categories .active {
+  color: var(--nuit);
+}
+
+.couleurs {
+  justify-content: flex-end;
+}
+
+.couleurs button {
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid var(--brume);
+}
+
+.couleurs .choisie {
+  border: 0.125rem dashed var(--nuit);
+}
+
+.liste {
+  padding-top: calc(2rem + var(--marge));
+  padding-bottom: calc(4rem + var(--marge));
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.carte {
+  opacity: 0;
+  transform: scale(0.5);
+}
+
+@media (max-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .grille {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .titre {
+    width: 100%;
+    text-align: center;
+  }
+
+  .filtres {
+    flex-direction: column;
+  }
+
+  .filtres > * {
+    flex: none;
+  }
+
+  .categories button {
+    text-align: center;
+  }
+
+  .intitule {
+    display: none;
+  }
+
+  .couleurs {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+}

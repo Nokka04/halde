@@ -1,0 +1,186 @@
+:root {
+  --neige: #eef4f7;
+  --brume: #d8e3ea;
+  --glace: #a9bfcc;
+  --ardoise: #7d98a8;
+  --orage: #5f7888;
+  --nuit: #101a22;
+  --orange: #ff5a1f;
+  --marge: 2rem;
+  --arrondi: 0.75rem;
+}
+
+@media (max-width: 1000px) {
+  :root {
+    --marge: 1.5rem;
+  }
+}
+
+/* Couche de base : les styles de composants passent toujours devant. */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--neige);
+    color: var(--nuit);
+    overflow-x: clip;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img,
+  canvas,
+  svg {
+    display: block;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    cursor: pointer;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  /* Typographie */
+
+  .titre1,
+  .titre2,
+  .titre3,
+  .titre4,
+  .titre5 {
+    font-family: var(--police-titre), sans-serif;
+    font-weight: 400;
+    line-height: 0.92;
+    text-transform: uppercase;
+  }
+
+  .titre1 {
+    font-size: clamp(4rem, 10vw, 10rem);
+    letter-spacing: -0.15rem;
+  }
+
+  .titre2 {
+    font-size: clamp(1.5rem, 2vw, 2rem);
+    letter-spacing: -0.0125rem;
+  }
+
+  .titre3 {
+    font-size: clamp(2.5rem, 6.5vw, 5rem);
+    letter-spacing: -0.035rem;
+  }
+
+  .titre4 {
+    font-size: clamp(2rem, 4.5vw, 4rem);
+  }
+
+  .titre5 {
+    font-size: clamp(1.25rem, 2vw, 3rem);
+  }
+
+  .mono {
+    font-family: var(--police-mono), monospace;
+    font-size: clamp(0.8rem, 0.75vw, 0.85rem);
+    font-weight: 500;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .monoMoyen {
+    font-size: clamp(1rem, 0.8vw, 1.25rem);
+  }
+
+  .monoBouton {
+    font-size: 0.85rem;
+  }
+
+  .lecture {
+    font-family: var(--police-lecture), sans-serif;
+    font-size: clamp(1.125rem, 0.75vw, 1.25rem);
+    font-weight: 400;
+    letter-spacing: -0.01rem;
+    line-height: 1.1;
+  }
+
+  .lectureGrande {
+    font-size: clamp(1.375rem, 0.95vw, 1.45rem);
+  }
+
+  .lecturePied {
+    font-size: 0.95rem;
+  }
+
+  .lecturePetite {
+    font-size: 0.8rem;
+  }
+
+  /* Gabarit */
+
+  .contenu {
+    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto;
+    padding: var(--marge);
+  }
+
+  /* Ligne de légende posée par-dessus une section, en haut ou en bas */
+  .legende {
+    position: absolute;
+    left: 50%;
+    width: 100%;
+    max-width: 2000px;
+    padding: 2.125rem;
+    display: flex;
+    transform: translateX(-50%);
+  }
+
+  .legendeHaut {
+    top: 0;
+    justify-content: space-between;
+  }
+
+  .legendeBas {
+    bottom: 0;
+    gap: 2rem;
+  }
+
+  /* Texte caché jusqu'à son apparition */
+  [data-attente] {
+    visibility: hidden;
+  }
+
+  @media (max-width: 1000px) {
+    .legende {
+      padding: 1.5rem;
+    }
+  }
+}

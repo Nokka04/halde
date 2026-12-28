@@ -1,0 +1,166 @@
+.menu {
+  position: fixed;
+  top: var(--marge);
+  left: 50%;
+  z-index: 20;
+  width: calc(100% - 2 * var(--marge));
+  max-width: 2000px;
+  color: var(--neige);
+  transform: translateX(-50%);
+  will-change: transform;
+}
+
+.barre,
+.panneau {
+  background: var(--nuit);
+}
+
+.barre {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  min-height: 3.8rem;
+  padding: 1rem 1.5rem 1rem 1.75rem;
+  border-radius: var(--arrondi);
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.marque {
+  line-height: 1;
+}
+
+.langues {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+  color: var(--ardoise);
+}
+
+.active {
+  color: var(--orange);
+}
+
+.icone {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 20px;
+  margin-left: 2.5rem;
+}
+
+.icone span {
+  height: 2px;
+  border-radius: 1px;
+  background: var(--neige);
+  transition: transform 0.2s ease;
+}
+
+.croix span:first-child {
+  transform: translate(-1.8px, 3.2px) rotate(45deg);
+}
+
+.croix span:last-child {
+  transform: translate(-1px, -3px) rotate(-45deg);
+}
+
+.panneau {
+  position: absolute;
+  top: calc(100% - 0.75rem);
+  left: 0;
+  width: 100%;
+  padding: 4rem 2rem 2rem;
+  border-radius: 0 0 var(--arrondi) var(--arrondi);
+  transform: scaleY(0);
+  transform-origin: center top;
+}
+
+.colonnes {
+  display: flex;
+  gap: 4rem;
+}
+
+.principale {
+  flex: 2 1 0;
+}
+
+.secondaire {
+  flex: 2.5 1 0;
+  display: flex;
+  gap: 2rem;
+}
+
+.secondaire > div {
+  flex: 1 1 0;
+}
+
+.intitule {
+  margin-bottom: 2rem;
+  color: var(--orage);
+}
+
+.grand {
+  overflow: clip;
+}
+
+.grand a,
+.mot {
+  display: block;
+}
+
+.petit {
+  border-bottom: 1px dashed var(--orage);
+}
+
+.petit a {
+  display: block;
+  padding: 1rem 0;
+}
+
+.reseaux {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: calc(18px + 1rem + 1px);
+  margin-top: 4rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--orage);
+}
+
+.reseaux a {
+  position: relative;
+  top: calc(11px - 0.75em);
+}
+
+/* La barre et son panneau sortent ensemble par le haut. */
+.menu {
+  transition: transform 0.4s ease;
+}
+
+.cachee {
+  transform: translate(-50%, -300%);
+}
+
+@media (max-width: 1000px) {
+  .colonnes {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .principale,
+  .secondaire,
+  .secondaire > div {
+    flex: none;
+    width: 100%;
+  }
+
+  .intitule,
+  .secondaire > .phares {
+    display: none;
+  }
+
+  .secondaire {
+    padding-bottom: 2rem;
+  }
+}

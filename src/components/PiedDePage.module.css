@@ -1,0 +1,79 @@
+.pied {
+  position: relative;
+  z-index: 1;
+  margin-top: -45svh;
+  background: var(--neige);
+}
+
+.contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 3rem;
+}
+
+.colonnes {
+  display: flex;
+  gap: 1rem;
+  width: 45%;
+}
+
+.colonnes > div {
+  flex: 1 1 0;
+}
+
+.intitule {
+  margin-bottom: 2rem;
+  color: var(--orage);
+}
+
+.liste {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.liste a {
+  display: block;
+}
+
+.mentions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.droits {
+  margin-bottom: 1.5rem;
+  color: var(--orage);
+  line-height: 1.25;
+}
+
+@media (max-width: 1000px) {
+  .pied {
+    margin-top: 0;
+  }
+
+  .contenu {
+    gap: 5rem;
+    padding: 3rem 2rem;
+  }
+
+  .colonnes {
+    flex-direction: column;
+    gap: 4rem;
+    width: 100%;
+  }
+
+  .liste {
+    gap: 0.5rem;
+  }
+}
+
+@media (min-width: 2000px) {
+  .pied {
+    margin-top: -40svh;
+  }
+}

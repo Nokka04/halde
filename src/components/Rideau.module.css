@@ -1,0 +1,16 @@
+.rideau {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bande {
+  position: absolute;
+  top: 0;
+  width: calc(10% + 5px);
+  height: 100%;
+  background: var(--orage);
+  transform: scaleX(0);
+}

@@ -1,0 +1,105 @@
+.ouverture {
+  height: 100svh;
+  overflow: hidden;
+}
+
+.colonnes {
+  display: flex;
+  height: 100%;
+}
+
+.textes,
+.droite {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.textes {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8rem 0 2rem;
+}
+
+.adresses {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.intitule {
+  margin-bottom: 1rem;
+  color: var(--orage);
+}
+
+.portrait {
+  height: 100%;
+  transform: translateY(1000px) scale(1.2);
+}
+
+.bloc {
+  position: relative;
+  padding: 12rem 2rem 3rem;
+  background: var(--nuit);
+  color: var(--neige);
+}
+
+.interieur {
+  max-width: calc(2000px - 4rem);
+  margin: 0 auto;
+}
+
+.centre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  width: 75%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.logo {
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 2rem;
+}
+
+.copie {
+  width: 30%;
+  margin-bottom: 2rem;
+  color: var(--orage);
+}
+
+.dos {
+  position: relative;
+  width: 12rem;
+  height: 16rem;
+  border-radius: var(--arrondi);
+  overflow: hidden;
+}
+
+@media (max-width: 1000px) {
+  .droite {
+    display: none;
+  }
+
+  .bloc {
+    padding-top: 8rem;
+  }
+
+  .copie {
+    width: 80%;
+  }
+}
+
+@media (min-width: 2400px) {
+  .textes {
+    justify-content: center;
+    gap: 20rem;
+  }
+
+  .centre {
+    width: 50%;
+  }
+}

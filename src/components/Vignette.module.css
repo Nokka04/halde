@@ -1,0 +1,46 @@
+.vignette {
+  will-change: transform;
+  background: var(--brume);
+  border-radius: var(--arrondi);
+}
+
+.photo {
+  display: block;
+  padding: 2rem 2rem calc(2rem + 2.8px);
+}
+
+@media (min-width: 1800px) {
+  .photo {
+    padding-bottom: calc(2rem + 2.6px);
+  }
+}
+
+.photo img {
+  height: auto;
+  aspect-ratio: 600 / 1165;
+}
+
+.infos {
+  padding: 0.5rem 1rem 1rem;
+}
+
+.ligne {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 0.5rem;
+}
+
+.bouton {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: var(--nuit);
+  border-radius: 0.5rem;
+  color: var(--neige);
+  font-size: clamp(0.75rem, 0.9vw, 0.8rem);
+  transition: transform 0.2s ease;
+}
+
+.bouton:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,52 @@
+/* La section reste collée en haut pendant 4 hauteurs d'écran. */
+.piste {
+  height: 500svh;
+}
+
+.section {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--neige);
+}
+
+.cadre {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  transform: scale(0);
+}
+
+.cadre img {
+  position: absolute;
+  inset: 0;
+}
+
+.silhouette {
+  mask: url("/accueil/emboite-masque.png") center / cover no-repeat;
+}
+
+.titre {
+  position: absolute;
+  top: 80%;
+  left: 12.5%;
+  width: 75%;
+  text-align: center;
+  transform: translateY(-50%);
+}
+
+.mots {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  width: 100%;
+  transform: translateY(-50%);
+}
+
+.mots p:first-child {
+  text-align: right;
+}

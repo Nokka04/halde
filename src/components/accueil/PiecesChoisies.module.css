@@ -1,0 +1,50 @@
+.section {
+  padding: 6rem 0;
+}
+
+.entete {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  color: var(--orage);
+  text-align: center;
+}
+
+.titre {
+  color: var(--nuit);
+}
+
+/* Filet horizontal, avec un petit trait vertical à chaque bout */
+.filet {
+  --trait: rgb(125 152 168 / 0.35);
+  position: relative;
+  width: calc(100% - 5rem);
+  height: 1px;
+  margin: 3rem auto 3.5rem;
+  background: var(--trait);
+}
+
+.filet::before,
+.filet::after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  width: 1px;
+  height: 1.5rem;
+  background: var(--trait);
+}
+
+.filet::before {
+  left: 0;
+}
+
+.filet::after {
+  right: 0;
+}
+
+.etiquettes {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}

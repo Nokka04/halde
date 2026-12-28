@@ -1,0 +1,22 @@
+.section {
+  position: relative;
+  height: 100svh;
+  background: var(--glace);
+  overflow: hidden;
+}
+
+.sphere {
+  position: absolute;
+  inset: 0;
+  cursor: auto;
+}
+
+.legende {
+  pointer-events: none;
+}
+
+@media (max-width: 1000px) {
+  .aide {
+    display: none;
+  }
+}

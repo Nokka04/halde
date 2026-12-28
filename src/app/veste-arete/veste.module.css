@@ -1,0 +1,231 @@
+/* La fiche reste collée en haut pendant 5 hauteurs d'écran. */
+.piste {
+  --hauteur: 100svh;
+  height: calc(var(--hauteur) + 500svh);
+}
+
+.fiche {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: var(--hauteur);
+  overflow: hidden;
+  background: var(--neige);
+}
+
+.visuel,
+.infos {
+  width: 50%;
+}
+
+.visuel {
+  position: relative;
+  overflow: hidden;
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+}
+
+.photo + .photo {
+  transform: translateY(100%);
+}
+
+.miniatures {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.miniatures div {
+  width: 4rem;
+  height: 5rem;
+  border: 0.75px solid var(--glace);
+  border-radius: 0.375rem;
+  overflow: hidden;
+  transform-origin: left bottom;
+}
+
+.infos {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 12rem 4rem 4rem;
+}
+
+.nom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.filet {
+  height: calc(1.5rem + 1px);
+  margin-top: 2.25rem;
+  border: 1px solid var(--brume);
+  border-bottom: 0;
+}
+
+.anneau {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-top: 1.5rem;
+  border: 1px solid var(--glace);
+  border-radius: 50%;
+}
+
+.anneau::before {
+  content: "";
+  width: 1.25rem;
+  height: 1.25rem;
+  background: #8fb4c4;
+  border-radius: 50%;
+}
+
+.tailles {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.tailles span {
+  opacity: 0.35;
+}
+
+.tailles span:first-child {
+  position: relative;
+  opacity: 1;
+}
+
+.tailles span:first-child::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: calc(50% - 0.125rem);
+  width: 0.25rem;
+  height: 0.25rem;
+  background: var(--nuit);
+  border-radius: 50%;
+}
+
+.boutons {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 800px;
+}
+
+.boutons button {
+  flex: 1 1 0;
+  padding: 1.25rem 0;
+  background: var(--nuit);
+  border-radius: 0.5rem;
+  color: var(--neige);
+  transition: transform 0.3s ease-in-out;
+}
+
+.boutons button:last-child {
+  background: var(--ardoise);
+}
+
+.boutons button:active {
+  transform: scale(0.95);
+}
+
+.moities {
+  display: flex;
+  height: 100svh;
+}
+
+.inverse {
+  flex-direction: row-reverse;
+}
+
+.texte,
+.image {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 0;
+}
+
+.texte {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.texte > div {
+  width: 90%;
+  padding: 4rem;
+}
+
+.texte h2,
+.texte p {
+  margin-bottom: 1rem;
+}
+
+.associes {
+  padding-bottom: 4rem;
+}
+
+.associes h2 {
+  max-width: 2000px;
+  margin: 0 auto;
+  padding: 6rem 2rem 0;
+}
+
+@media (max-width: 1024px) {
+  .piste {
+    --hauteur: 150svh;
+  }
+
+  .fiche {
+    flex-direction: column;
+  }
+
+  .visuel,
+  .infos {
+    width: 100%;
+    height: 50%;
+  }
+
+  .infos {
+    justify-content: center;
+    padding: 3rem 1.5rem;
+  }
+
+  .miniatures {
+    bottom: 1.5rem;
+    left: 1.5rem;
+  }
+
+  .miniatures div {
+    width: 2.75rem;
+    height: 3.25rem;
+  }
+
+  .moities {
+    flex-direction: column-reverse;
+    height: 175svh;
+  }
+
+  .texte > div {
+    width: 100%;
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 2000px) {
+  .infos {
+    padding-top: 25svh;
+  }
+
+  .texte > div {
+    width: 70%;
+  }
+}

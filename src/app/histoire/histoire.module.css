@@ -1,0 +1,124 @@
+.ouverture {
+  position: relative;
+  z-index: 1;
+  height: 125svh;
+}
+
+.fond {
+  position: absolute;
+  inset: 0;
+}
+
+.blocs {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: 2000px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 10rem 2.125rem;
+  color: var(--ardoise);
+}
+
+.aDroite {
+  align-self: flex-end;
+}
+
+.bas {
+  width: 100%;
+}
+
+.titre {
+  width: 75%;
+  margin: 0 auto;
+  color: var(--neige);
+  text-align: center;
+}
+
+.rangee {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 4rem;
+}
+
+.recit {
+  position: relative;
+  z-index: 1;
+  padding: 8rem 0;
+  background: var(--neige);
+  text-align: center;
+}
+
+.logo {
+  width: 8rem;
+  height: 8rem;
+  margin: 0 auto 4rem;
+}
+
+.paragraphes {
+  width: 60%;
+  margin: 0 auto;
+}
+
+.paragraphes p {
+  margin-bottom: 2rem;
+}
+
+.galerie {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100svh;
+  background: var(--ardoise);
+  overflow: hidden;
+}
+
+.mur {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: flex;
+  gap: 4rem;
+  width: 160vw;
+  height: 100%;
+  margin-left: -80vw;
+}
+
+.colonne {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.image {
+  flex: 1 1 0;
+  min-height: 0;
+  border-radius: var(--arrondi);
+  overflow: hidden;
+}
+
+.vide {
+  height: 600svh;
+}
+
+@media (max-width: 1000px) {
+  .blocs {
+    padding: 10rem 1.5rem 16rem;
+    color: var(--neige);
+  }
+
+  .titre,
+  .paragraphes {
+    width: 100%;
+  }
+
+  .mur {
+    width: 250vw;
+    margin-left: -125vw;
+  }
+}

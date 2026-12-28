@@ -1,0 +1,148 @@
+.section {
+  --pointille: 1.5px dashed rgb(255 255 255 / 0.15);
+  position: relative;
+  height: 125svh;
+  background: var(--neige);
+}
+
+.bandeau {
+  position: relative;
+  height: 80svh;
+  background: var(--brume);
+  overflow: hidden;
+}
+
+.bandeau img {
+  position: relative;
+}
+
+.marque {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: var(--ardoise);
+  transform: scale(5);
+}
+
+.carte {
+  position: absolute;
+  z-index: 2;
+  top: 40svh;
+  right: 8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 35%;
+  height: 80svh;
+  max-height: 900px;
+  padding: 4rem 3rem;
+  background: var(--nuit);
+  border-radius: var(--arrondi);
+  text-align: center;
+}
+
+.titre {
+  width: 90%;
+  color: var(--neige);
+}
+
+.texte {
+  color: var(--ardoise);
+}
+
+.texte p {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.champ {
+  width: 100%;
+  height: 51px;
+  padding: 1rem;
+  background: #1c2a35;
+  border: var(--pointille);
+  border-radius: 0.5rem;
+  outline: none;
+  color: var(--neige);
+  font-family: var(--police-mono), monospace;
+  font-size: 13.3333px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.champ::placeholder {
+  color: #757575;
+}
+
+.champ:focus-visible {
+  border-color: var(--ardoise);
+}
+
+.envoi {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 2rem;
+  background: var(--orange);
+  border-radius: 50%;
+  color: var(--nuit);
+}
+
+.envoi svg {
+  width: 28px;
+}
+
+.note {
+  width: 100%;
+  padding-top: 2rem;
+  border-top: var(--pointille);
+  color: var(--orage);
+}
+
+.note p {
+  width: 40%;
+  margin: 0 auto;
+}
+
+@media (max-width: 1000px) {
+  .section {
+    height: 160svh;
+  }
+
+  .carte {
+    top: 80svh;
+    right: 0;
+    width: 100%;
+    padding: 5rem 2rem;
+    border-radius: 0;
+  }
+
+  .titre,
+  .texte p {
+    width: 100%;
+  }
+
+  .note p {
+    width: 75%;
+  }
+}
+
+@media (min-width: 2000px) {
+  .carte {
+    width: 25%;
+    height: 60svh;
+  }
+
+  .titre {
+    margin-top: 2rem;
+    font-size: 2.5vw;
+  }
+
+  .texte {
+    margin-top: -2rem;
+  }
+}

@@ -1,0 +1,156 @@
+.bouton {
+  --bord: 2rem;
+  position: fixed;
+  right: var(--bord);
+  bottom: var(--bord);
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  height: 3.5rem;
+  padding: 0 1.5rem;
+  background: var(--nuit);
+  border-radius: var(--arrondi);
+  color: var(--neige);
+  transition: transform 0.2s ease;
+}
+
+.bouton:active,
+.commander:active {
+  transform: scale(0.95);
+}
+
+.compteur {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--neige);
+  border-radius: 50%;
+  color: var(--nuit);
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.panneau {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  height: calc(100svh - 4rem);
+  padding: 2rem;
+  background: var(--nuit);
+  border-radius: var(--arrondi);
+  color: var(--neige);
+  transform: translateX(calc(100% + 4rem));
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+.ouvert {
+  transform: none;
+}
+
+.entete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.vide {
+  margin: auto;
+}
+
+.liste {
+  flex: 1;
+  min-height: 0;
+  margin-top: 2rem;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.liste::-webkit-scrollbar {
+  display: none;
+}
+
+.article {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.article + .article {
+  border-top: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.photo {
+  flex: none;
+  width: 100px;
+  height: 100px;
+  padding: 0.5rem;
+  background: var(--brume);
+  border-radius: 0.5rem;
+}
+
+.photo img {
+  object-fit: contain;
+}
+
+.details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.details p:first-child {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.retirer {
+  margin-top: 0.5rem;
+  color: var(--orage);
+}
+
+.pied {
+  padding-top: 2rem;
+  border-top: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.commander {
+  width: 100%;
+  padding: 1.25rem;
+  background: var(--neige);
+  border-radius: 0.5rem;
+  color: var(--nuit);
+  transition: transform 0.2s ease;
+}
+
+@media (max-width: 1000px) {
+  .bouton {
+    --bord: 1rem;
+  }
+
+  .panneau {
+    top: 1rem;
+    right: 1rem;
+    width: calc(100% - 2rem);
+    height: calc(100svh - 2rem);
+    padding: 1.5rem;
+  }
+}

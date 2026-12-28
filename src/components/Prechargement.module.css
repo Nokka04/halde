@@ -1,0 +1,73 @@
+.prechargement {
+  --largeur: 50vw;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+}
+
+.barre,
+.fenetre {
+  position: absolute;
+  inset: 0;
+}
+
+.barre {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--glace);
+}
+
+.jauge {
+  position: absolute;
+  top: 0;
+  left: 22.5%;
+  width: 55%;
+  height: 100%;
+  background: var(--brume);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.mot {
+  position: relative;
+  visibility: hidden;
+  color: var(--brume);
+  font-family: var(--police-titre), sans-serif;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  mix-blend-mode: difference;
+}
+
+.cache {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.cache > span {
+  display: inline-block;
+}
+
+/* La fenêtre est un trou dans un écran uni : l'ombre portée couvre tout le reste. */
+.fenetre {
+  inset: 50% auto auto 50%;
+  width: var(--largeur);
+  height: calc(var(--largeur) / 10);
+  margin: calc(var(--largeur) / -20) 0 0 calc(var(--largeur) / -2);
+  border-radius: calc(var(--largeur) * 0.018);
+  box-shadow: 0 0 0 100vmax var(--ardoise);
+  will-change: transform;
+}
+
+@media (max-width: 800px) {
+  .prechargement {
+    --largeur: 90vw;
+  }
+
+  .jauge {
+    left: 0;
+    width: 100%;
+  }
+}
